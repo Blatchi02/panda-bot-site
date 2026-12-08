@@ -1,182 +1,74 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Chasse aux Pandas 🐼</title>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Chasse Aux Pandas — bot Discord</title>
     <style>
-        /* Reset basique */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Roboto', sans-serif;
-            background: linear-gradient(135deg, #0f172a, #1e293b);
-            color: #f8f8f8;
-            line-height: 1.6;
-            padding: 40px 20px;
-        }
-
-        h1, h2 {
-            font-family: 'Fredoka One', cursive;
-        }
-
-        h1 {
-            font-size: 2.8rem;
-            color: #00ffcc;
-            margin-bottom: 20px;
-            text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
-        }
-
-        h2 {
-            font-size: 1.8rem;
-            color: #ffcc00;
-            margin-bottom: 10px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .box {
-            background: rgba(30, 41, 59, 0.95);
-            border-radius: 15px;
-            padding: 25px 30px;
-            margin: 20px 0;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .box:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.5);
-        }
-
-        a {
-            color: #00ffcc;
-            font-weight: 500;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        ul {
-            list-style-type: disc;
-            padding-left: 20px;
-        }
-
-        p {
-            margin-bottom: 12px;
-        }
-
-        .section-title {
-            border-bottom: 2px solid #00ffcc;
-            padding-bottom: 5px;
-            margin-bottom: 15px;
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            color: #888;
-            font-size: 0.9rem;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #0f172a, #1e293b); color: #f8f8f8; line-height: 1.6; padding: 40px 20px; }
+        h1 { font-size: 1.9rem; font-weight: 700; color: #f8f8f8; margin-bottom: 20px; }
+        h2 { font-size: 1.15rem; font-weight: 700; color: #f8f8f8; margin-top: 30px; margin-bottom: 10px; border-bottom: 1px solid #475569; padding-bottom: 5px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        .box { background: rgba(30, 41, 59, 0.95); border-radius: 15px; padding: 25px 30px; margin: 20px 0; box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
+        a { color: #7dd3fc; font-weight: 500; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul { list-style-type: disc; padding-left: 20px; }
+        p { margin-bottom: 12px; }
+        .ph { background: rgba(255,255,255,0.08); color: #f8f8f8; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+        .cta { display: inline-block; background: #22c55e; color: #ffffff; font-size: 1.2rem; font-weight: 700; padding: 12px 28px; border-radius: 10px; margin: 10px 0; }
+        .cta:hover { text-decoration: none; filter: brightness(1.1); }
+        .cmd { background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+        footer { text-align: center; margin-top: 40px; color: #888; font-size: 0.9rem; }
     </style>
 </head>
 <body>
-
 <div class="container">
-    <h1>🐼 La Chasse aux Pandas</h1>
+<div class="box">
+<h1>🐼 La Chasse Aux Pandas</h1>
+<p>« La Chasse Aux Pandas » est un bot Discord de collection. Tu attrapes des pandas, tu regardes leurs statistiques génétiques, tu les fais combattre, tu les échanges avec d'autres joueurs et tu essaies d'avoir les meilleurs.</p>
+<p><a class="cta" href="https://discord.com/oauth2/authorize?client_id=1483761818294812753">Clique ici 👈</a></p>
+<p>Le lien ouvre Discord et ajoute le bot à un serveur dont tu as la permission de gérer.</p>
+</div>
 
-    <div class="box">
-        <h2 class="section-title">✅ Vérification</h2>
-        <p>Cette page est utilisée pour la vérification des rôles liés au bot "La Chasse aux Pandas".</p>
-        <p>Aucune action n’est requise de votre part. Si vous accédez à cette page, cela signifie simplement qu’un serveur utilise le bot.</p>
-        <p>Le bot "La Chasse aux Pandas" permet de collectionner, fusionner et combattre avec des pandas dans une expérience ludique sur Discord.</p>
-        <p>Merci d’utiliser "La Chasse aux Pandas" ❤️</p>
-    </div>
+<div class="box">
+<h2>Comment ça marche</h2>
+<p>Ajoute le bot, puis lance <span class="cmd">/start</span> dans ton serveur : le jeu te crée un profil et t'offre ton premier panda. Ensuite, tout se joue avec des commandes à taper dans le chat :</p>
+<ul>
+<li><span class="cmd">/attraper</span> — capture un panda aléatoire. Chaque panda a 6 statistiques génétiques (IV) notées sur 20, une nature et une rareté : Commun, Rare, Épique, Légendaire ou Mythique. Un panda 120/120 est extrêmement rare.</li>
+<li><span class="cmd">/afficher</span> — consulte la fiche complète d'un panda : ses 6 IV, sa nature et son rang génétique.</li>
+<li><span class="cmd">/capsule</span> — utilise des capsules (argent ou or) pour faire monter les IV d'un panda jusqu'à 20/20.</li>
+<li><span class="cmd">/fusion</span> — fusionne deux pandas : le bébé hérite d'une partie des meilleurs IV de ses parents.</li>
+<li><span class="cmd">/combat</span> — affronte des monstres. Les IV, la nature et l'équipement de ton panda changent tout au combat.</li>
+<li><span class="cmd">/echanger</span> — échange tes pandas avec d'autres joueurs.</li>
+</ul>
+</div>
 
-    <div class="box">
-        <h2 class="section-title">🔒 Politique de Confidentialité</h2>
-        <p>1. <strong>Données collectées</strong><br>
-        Le bot collecte uniquement les données nécessaires à son fonctionnement :</p>
-        <ul>
-            <li>ID utilisateur Discord</li>
-            <li>Données de jeu (coins, pandas, progression)</li>
-        </ul>
+<div class="box">
+<h2>L'économie et les quêtes</h2>
+<p>Chaque panda capturé rapporte des coins. Tu les gagnes aussi avec <span class="cmd">/daily</span> (bonus journalier) et <span class="cmd">/bonus</span> (bonus horaire), puis tu les dépenses dans la boutique (<span class="cmd">/boutique</span>) pour acheter des pandas par rareté, ou dans la boutique de combat pour l'équipement et les capsules IV. Des quêtes quotidiennes et hebdomadaires (<span class="cmd">/quete</span>, <span class="cmd">/claim</span>) rapportent des récompenses supplémentaires.</p>
+</div>
 
-        <p>2. <strong>Utilisation des données</strong><br>
-        Les données sont utilisées uniquement pour assurer le bon fonctionnement du bot.</p>
+<div class="box">
+<h2>Premium</h2>
+<p>L'abonnement Premium coûte <span class="ph">1,99 $ US par mois</span> et se prend directement dans Discord, sur la boutique du bot (paiement traité par Discord). Il débloque : gains doublés sur les captures, les ventes, <span class="cmd">/daily</span> et <span class="cmd">/bonus</span>, captures toutes les 20 minutes au lieu de 30, une quête quotidienne en plus, un badge 💎 sur le profil, et un panda Premium offert chaque mois (<span class="cmd">/premium_panda</span>) avec 3 IV garantis à 20/20 et une rareté qui monte avec ton ancienneté Premium : Épique à 3 mois, Légendaire à 6 mois, Mythique à 12 mois. Tu veux essayer avant de payer ? <span class="cmd">/premium_test</span> offre 1 mois de Premium, une seule fois.</p>
+</div>
 
-        <p>3. <strong>Partage des données</strong><br>
-        Aucune donnée n’est vendue, échangée ou partagée avec des tiers.</p>
-
-        <p>4. <strong>Sécurité</strong><br>
-        Nous mettons en place des mesures pour protéger les données stockées.</p>
-
-        <p>5. <strong>Conservation</strong><br>
-        Les données sont conservées tant que nécessaire pour le fonctionnement du bot.</p>
-
-        <p>6. <strong>Suppression des données</strong><br>
-        Vous pouvez demander la suppression de vos données via le serveur officiel.</p>
-
-        <p>7. <strong>Contact</strong><br>
-        Serveur officiel : <a href="https://discord.gg/VxmARdxgF8">https://discord.gg/VxmARdxgF8</a></p>
-    </div>
-
-    <div class="box">
-        <h2 class="section-title">📜 Conditions d’Utilisation</h2>
-        <p>En utilisant le bot "La Chasse aux Pandas", vous acceptez les conditions suivantes :</p>
-
-        <p>1. <strong>Utilisation du service</strong><br>
-        Le bot est fourni à des fins de divertissement. Nous ne garantissons pas un fonctionnement continu ou sans erreur.</p>
-
-        <p>2. <strong>Données</strong><br>
-        Le bot peut stocker certaines données nécessaires au fonctionnement, comme :</p>
-        <ul>
-            <li>ID utilisateur Discord</li>
-            <li>Progression du jeu</li>
-            <li>Coins et pandas collectés</li>
-        </ul>
-
-        <p>3. <strong>Comportement des utilisateurs</strong><br>
-        Les utilisateurs s’engagent à ne pas exploiter, détourner ou abuser du bot.</p>
-
-        <p>4. <strong>Sanctions</strong><br>
-        Nous nous réservons le droit de restreindre ou bloquer l’accès au bot en cas d’abus.</p>
-
-        <p>5. <strong>Modifications</strong><br>
-        Les fonctionnalités du bot et ces conditions peuvent être modifiées à tout moment.</p>
-
-        <p>En utilisant le bot, vous acceptez ces conditions.</p>
-    </div>
-
-    <div class="box">
-        <h2 class="section-title">🌐 Serveur Discord</h2>
-        <p>Rejoignez notre serveur pour jouer et interagir avec la communauté :</p>
-        <p><a href="https://discord.gg/VxmARdxgF8">Rejoindre le serveur</a></p>
-    </div>
-
-    <div class="box">
-        <h2 class="section-title">📄 Documents légaux</h2>
-        <ul>
-            <li><a href="cgu.html">Conditions Générales d’Utilisation (CGU)</a></li>
-            <li><a href="cgv.html">Conditions Générales de Vente (CGV) — Abonnement Premium</a></li>
-            <li><a href="confidentialite.html">Politique de confidentialité complète (RGPD)</a></li>
-        </ul>
-    </div>
+<div class="box">
+<h2>Liens</h2>
+<ul>
+<li><a href="https://discord.gg/VxmARdxgF8">Serveur officiel du bot</a></li>
+<li><a href="cgu.html">Conditions Générales d'Utilisation (CGU)</a></li>
+<li><a href="cgv.html">Conditions Générales de Vente (CGV)</a></li>
+<li><a href="confidentialite.html">Politique de confidentialité</a></li>
+</ul>
+<p>Une question ? Contact : lachasseauxpandas@gmail.com</p>
+</div>
 </div>
 
 <footer>
-    © 2026 La Chasse aux Pandas 🐼
+  <a href="cgu.html">CGU</a> · <a href="cgv.html">CGV</a> · <a href="confidentialite.html">Politique de confidentialité</a>
 </footer>
-
+</div>
 </body>
 </html>
